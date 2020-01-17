@@ -14,7 +14,7 @@
 1. Replace the comments or pseudo-code with real code.
 1. Optimize the real code.
 
-* ###  Act like you make 000/hr
+* ###  Act like you make 1000/hr
 
 “_Pretend your time is worth ,000/hr. Would you spend five of them doing extra work for free? Would you waste one on being angry?_” -Niklas Göke
 
